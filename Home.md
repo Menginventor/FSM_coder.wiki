@@ -5,5 +5,6 @@ This project aim to unify FSM diagram and CPP code. Also many Arduino beginner/s
 ## Development tools.
 1. [File system access API](https://web.dev/file-system-access/?fbclid=IwAR2IQ15oDp_1xU3wLq7YyxQBFUGPrFkaZ0-_9VNRgd4x9CvdGVOwmM_VU18)
 2. [Konva](https://konvajs.org/) For diagram drawing
+3. [Ace editor](https://ace.c9.io/) For edit code in state
 
 
