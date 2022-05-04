@@ -26,9 +26,9 @@ void fsm_init_state_enter(){
   /*
     State's code
   */
-    fsm_state = &fsm_init_state_loop;//This line will automatically generate
+    fsm_state = &fsm_init_state_update;//This line will automatically generate
 }
-void fsm_init_state_loop(){
+void fsm_init_state_update(){
   /*
     State's code
   */
@@ -39,7 +39,7 @@ void fsm_init_state_loop(){
     }
     else if (transition_condition2){
         //transition action
-         fsm_state = &next_state;//This line will automatically generate
+         fsm_state = &fsm_user_define_state_enter;//This line will automatically generate
     }
 
 }
@@ -48,9 +48,9 @@ void fsm_user_define_state_enter(){
   /*
     State's code
   */
-    fsm_state = &fsm_user_define_state_loop;//This line will automatically generate
+    fsm_state = &fsm_user_define_state_update;//This line will automatically generate
 }
-void fsm_user_define_state_loop(){
+void fsm_user_define_state_update(){
   /*
     State's code
   */
